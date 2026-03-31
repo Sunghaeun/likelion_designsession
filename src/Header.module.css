@@ -1,0 +1,72 @@
+.headerContainer{
+  width: 100vw;
+  height: 76px;
+  flex-shrink: 0;
+
+  display: flex;
+  justify-content: space-between;
+  flex-direction: row;
+
+  background: #FFF;
+  box-shadow: 0 4px 8.5px 0 rgba(0, 0, 0, 0.06);
+
+  padding-top: 18px;
+  box-sizing: border-box;
+}
+
+.logo{
+  display: flex;
+  align-items: center;
+  margin-left: 170px;
+  margin-right: 93px;
+}
+
+.logoImage {
+  height: 40px; /* Adjust as needed */
+  margin-right: 10px;
+}
+
+.headerLogo {
+  height: 40px; /* Adjust as needed */
+  margin-left: 40px; /* Align with existing logo margin */
+  margin-right: 20px;
+}
+
+.logoText {
+  font-family: 'Arial', sans-serif; /* Or a suitable font from your project */
+  font-size: 24px;
+  font-weight: bold;
+  color: #333; /* Adjust as needed */
+}
+
+.buttonContainer{
+  width: 120px;
+  height: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin: 0 10px;
+  text-decoration: none;
+
+}
+
+.currentPage{
+  border-bottom: 4px solid #2563EB;
+}
+
+.currentPage span{
+  color: #2563EB;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.button{
+  color: #525252;
+}
+
+.nav{
+  display:flex !important;
+  flex-direction: row;
+}
